@@ -32,7 +32,7 @@
         "regex": true
     },
     {
-        "trigger": "кацап(а|ів|и|)",
+        "trigger": "кацап(а|ів|и|ом|)",
         "regex": true
     },
     {
@@ -48,7 +48,7 @@
         "regex": true
     },
     {
-        "trigger": "москал(і|ь|иха)",
+        "trigger": "москал(і|ь|иха|ів|я)",
         "regex": true
     },
     {
