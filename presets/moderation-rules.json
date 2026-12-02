@@ -36,7 +36,7 @@
         "regex": true
     },
     {
-        "trigger": "рашк(у|а|і|и)",
+        "trigger": "раш(ку|ка|кі|ки|ці)",
         "regex": true
     },
     {
